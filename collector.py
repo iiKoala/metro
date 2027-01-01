@@ -91,7 +91,7 @@ def main():
         live.add(e.id)
         old = state["alerts"].get(e.id, {})
         state["alerts"][e.id] = {"title": text(a.header_text), "detail": text(a.description_text),
-            "first": old.get("first", now), "ended": None}
+            "first": old.get("first", now), "effect": int(a.effect), "ended": None}
     for i, a in state["alerts"].items():
         if i not in live and not a["ended"]:
             a["ended"] = now
