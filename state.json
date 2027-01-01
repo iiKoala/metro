@@ -218,8 +218,8 @@
    "date": "20270102",
    "stops": {
     "219282": {
-     "at": 1798828823,
-     "delay": 212,
+     "at": 1798828807,
+     "delay": 196,
      "name": "Belmore",
      "section": "Southwest"
     },
@@ -230,14 +230,14 @@
      "section": "Southwest"
     },
     "2195132": {
-     "at": 1798828952,
-     "delay": 211,
+     "at": 1798828940,
+     "delay": 199,
      "name": "Lakemba",
      "section": "Southwest"
     },
     "2195142": {
-     "at": 1798829050,
-     "delay": 205,
+     "at": 1798829047,
+     "delay": 202,
      "name": "Wiley Park",
      "section": "Southwest"
     },
