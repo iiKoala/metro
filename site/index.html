@@ -13,7 +13,10 @@ li{position:relative;padding-left:16px}li:before{content:"";position:absolute;le
 .a{border-left:6px solid #e8a317}small{opacity:.75}
 </style>
 <header><div><h1>Is the Metro late?</h1><span id="up">Loading…</span></div></header>
-<main><p><label>From <input type="date" id="from"></label> <label>To <input type="date" id="to"></label> <button id="clear">Show all dates</button></p><h2>Service alerts</h2><label><input type="checkbox" id="past"> Show past alerts</label><div id="alerts"></div><h2>Departures more than 3 minutes late</h2><div id="days" aria-label="Choose days"></div><div id="list"></div></main>
+<main><h2>Current service alerts</h2><div id="alerts"></div>
+<h2>Current late departures</h2><div id="now"></div>
+<hr><h2>History</h2><p><label>From <input type="date" id="from"></label> <label>To <input type="date" id="to"></label> <button id="clear">Show all dates</button></p><div id="days" aria-label="Choose days"></div>
+<h3>Past service alerts</h3><div id="old"></div><h3>Past late departures</h3><div id="list"></div></main>
 <script>
 const $=i=>document.getElementById(i), off=new Set();
 const fmt=(t,o)=>new Intl.DateTimeFormat("en-AU",{timeZone:"Australia/Sydney",...o}).format(t*1000);
@@ -21,26 +24,41 @@ const hm=t=>fmt(t,{hour:"numeric",minute:"2-digit"});
 const day=d=>new Date(d.slice(0,4),d.slice(4,6)-1,d.slice(6)).toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"});
 function el(tag,text,parent,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;parent.append(e);return e}
 let data;
+const when=t=>fmt(t,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+const iso=t=>new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Sydney"}).format(t*1000);
+const dash=d=>`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`;
+function alertCard(a,box){const c=el("article","",box,"a");el("strong",a.title,c);el("div",a.detail,c);el("small",a.ended?`Ran from ${when(a.first)} to ${when(a.ended)}`:`First seen ${when(a.first)}`,c)}
+function tripCard(t,box){const f=t.stops[0],c=el("article","",box);
+  el("strong",`${day(t.date)}, ${hm(f.at)}: late from ${f.name} (${f.section})`,c);
+  el("div",t.to?"Towards "+t.to:"",c);const o=el("ol","",c);
+  for(const s of t.stops)el("li",`${s.name}, ${hm(s.at)}, ${Math.floor(s.delay/60)} min ${s.delay%60} s late (${s.section})`,o)}
 function draw(){
-  $("up").textContent="Last checked "+fmt(data.updated,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
-  $("alerts").replaceChildren();$("days").replaceChildren();$("list").replaceChildren();
-  const dash=d=>`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`;
-  const dates=[...new Set(data.trips.map(t=>t.date).filter(d=>within(dash(d),dash(d))))].sort().reverse();
-  const iso=t=>new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Sydney"}).format(t*1000);
+  $("up").textContent="Last checked "+when(data.updated);
+  for(const i of ["alerts","now","days","old","list"])$(i).replaceChildren();
+  const stale=Date.now()/1000-data.updated>1200;
+  // current = last late stop passed within 15 minutes of the latest check
+  const isNow=t=>!stale&&t.stops.at(-1).at>data.updated-900;
+  const sorted=[...data.trips].sort((a,b)=>b.stops[0].at-a.stops[0].at);
+  const alerts=[...data.alerts].sort((a,b)=>b.first-a.first);
+  if(stale)el("p","Data is more than 20 minutes old, so current conditions are unknown.",$("now"));
+  const live=stale?[]:alerts.filter(a=>!a.ended);
+  live.forEach(a=>alertCard(a,$("alerts")));
+  if(!live.length)el("p",stale?"Data is out of date. Check TfNSW for current alerts.":"No current Metro alerts from TfNSW.",$("alerts"));
+  const current=sorted.filter(isNow);
+  current.forEach(t=>tripCard(t,$("now")));
+  if(!current.length&&!stale)el("p","No late departures in the last 15 minutes.",$("now"));
   const from=$("from").value,to=$("to").value,within=(a,b)=>(!from||b>=from)&&(!to||a<=to);
-  const past=$("past").checked;
-  const alerts=data.alerts.filter(a=>past?within(iso(a.first),iso(a.ended||data.updated)):!a.ended).sort((a,b)=>b.first-a.first);
-  if(!alerts.length)el("p",past?"No alerts saved for these dates.":"No current Metro alerts from TfNSW.",$("alerts"));
-  for(const a of alerts){const c=el("article","",$("alerts"),"a");el("strong",a.title,c);el("div",a.detail,c);const when=t=>fmt(t,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});el("small",a.ended?`Ran from ${when(a.first)} to ${when(a.ended)}`:`First seen ${when(a.first)}`,c)}
+  const past=sorted.filter(t=>!isNow(t)&&within(dash(t.date),dash(t.date)));
+  const dates=[...new Set(past.map(t=>t.date))].sort().reverse();
   for(const d of dates){const b=el("button",day(d),$("days"));b.setAttribute("aria-pressed",!off.has(d));b.onclick=()=>{off.has(d)?off.delete(d):off.add(d);draw()}}
-  const trips=data.trips.filter(t=>dates.includes(t.date)&&!off.has(t.date)).sort((a,b)=>b.stops[0].at-a.stops[0].at);
-  if(!trips.length)el("p",dates.length?"Select a day to see late trains.":"No late departures recorded for these dates.",$("list"));
-  for(const t of trips){const f=t.stops[0],c=el("article","",$("list"));
-    el("strong",`${day(t.date)}, ${hm(f.at)}: late from ${f.name} (${f.section})`,c);
-    el("div",t.to?"Towards "+t.to:"",c);const o=el("ol","",c);
-    for(const s of t.stops)el("li",`${s.name}, ${hm(s.at)}, ${Math.floor(s.delay/60)} min ${s.delay%60} s late (${s.section})`,o)}
+  const ended=alerts.filter(a=>a.ended&&within(iso(a.first),iso(a.ended))&&!off.has(iso(a.first).replaceAll("-","")));
+  ended.forEach(a=>alertCard(a,$("old")));
+  if(!ended.length)el("p","No past alerts for these dates.",$("old"));
+  const shown=past.filter(t=>!off.has(t.date));
+  shown.forEach(t=>tripCard(t,$("list")));
+  if(!shown.length)el("p","No past late departures for these dates.",$("list"));
 }
-for(const i of ["from","to","past"])$(i).onchange=()=>data&&draw();
+for(const i of ["from","to"])$(i).onchange=()=>data&&draw();
 $("clear").onclick=()=>{$("from").value=$("to").value="";off.clear();data&&draw()};
 const load=()=>fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{data=d;draw()}).catch(()=>$("up").textContent="Couldn’t load data. Try refreshing.");
 load();setInterval(load,300000);
