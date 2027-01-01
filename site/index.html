@@ -10,7 +10,7 @@ button[aria-pressed=true]{background:var(--teal);color:#fff}
 article{background:var(--card);padding:12px 16px;margin:10px 0;border-radius:8px}
 ol{list-style:none;margin:8px 0 0 6px;padding:0;border-left:4px solid var(--teal)}
 li{position:relative;padding-left:16px}li:before{content:"";position:absolute;left:-9px;top:6px;width:8px;height:8px;border:3px solid var(--teal);border-radius:50%;background:var(--card)}
-.a{border-left:6px solid #e8a317}small{opacity:.75}
+.a{border-left:6px solid #e8a317}.red{border-left-color:#d32f2f}small{opacity:.75}
 </style>
 <header><div><h1>Is the Metro late?</h1><span id="up">Loading…</span></div></header>
 <main><h2>Current service alerts</h2><div id="alerts"></div>
@@ -27,7 +27,12 @@ let data;
 const when=t=>fmt(t,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
 const iso=t=>new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Sydney"}).format(t*1000);
 const dash=d=>`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`;
-function alertCard(a,box){const c=el("article","",box,"a");el("strong",a.title,c);el("div",a.detail,c);el("small",a.ended?`Ran from ${when(a.first)} to ${when(a.ended)}`:`First seen ${when(a.first)}`,c)}
+// red = trains affected, yellow = lifts, escalators, station notices
+function isService(a){if(/\b(lifts?|escalators?)\b/i.test(a.title))return false;
+  return [1,2,3,4].includes(a.effect)||/delay|not running|no (metro|trains|services)|replac\w* (metro|trains)|buses replace|suspend|cancel|not stopping|reduced service|longer wait/i.test(a.title+" "+a.detail)}
+function alertCard(a,box,unchecked){const c=el("article","",box,isService(a)?"a red":"a");
+  el("div",isService(a)?"Train service":"Station or other notice",c);
+  if(unchecked)el("strong",`Not checked since ${when(data.updated)}. This may no longer apply. `,c);el("strong",a.title,c);el("div",a.detail,c);el("small",a.ended?`Ran from ${when(a.first)} to ${when(a.ended)}`:`First seen ${when(a.first)}`,c)}
 function tripCard(t,box){const f=t.stops[0],c=el("article","",box);
   el("strong",`${day(t.date)}, ${hm(f.at)}: late from ${f.name} (${f.section})`,c);
   el("div",t.to?"Towards "+t.to:"",c);const o=el("ol","",c);
@@ -41,9 +46,10 @@ function draw(){
   const sorted=[...data.trips].sort((a,b)=>b.stops[0].at-a.stops[0].at);
   const alerts=[...data.alerts].sort((a,b)=>b.first-a.first);
   if(stale)el("p","Data is more than 20 minutes old, so current conditions are unknown.",$("now"));
-  const live=stale?[]:alerts.filter(a=>!a.ended);
-  live.forEach(a=>alertCard(a,$("alerts")));
-  if(!live.length)el("p",stale?"Data is out of date. Check TfNSW for current alerts.":"No current Metro alerts from TfNSW.",$("alerts"));
+  const live=alerts.filter(a=>!a.ended).sort((a,b)=>isService(b)-isService(a));
+  if(stale&&live.length)el("p","These are the last alerts we saw. Check TfNSW for current ones.",$("alerts"));
+  live.forEach(a=>alertCard(a,$("alerts"),stale));
+  if(!live.length)el("p",stale?`No alerts at the last check (${when(data.updated)}). Check TfNSW for current ones.`:"No current Metro alerts from TfNSW.",$("alerts"));
   const current=sorted.filter(isNow);
   current.forEach(t=>tripCard(t,$("now")));
   if(!current.length&&!stale)el("p","No late departures in the last 15 minutes.",$("now"));
