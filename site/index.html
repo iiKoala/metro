@@ -13,7 +13,7 @@ li{position:relative;padding-left:16px}li:before{content:"";position:absolute;le
 .a{border-left:6px solid #e8a317}small{opacity:.75}
 </style>
 <header><div><h1>Is the Metro late?</h1><span id="up">Loading…</span></div></header>
-<main><h2>Service alerts</h2><div id="alerts"></div><h2>Departures more than 3 minutes late</h2><div id="days" aria-label="Choose days"></div><div id="list"></div></main>
+<main><p><label>From <input type="date" id="from"></label> <label>To <input type="date" id="to"></label> <button id="clear">Show all dates</button></p><h2>Service alerts</h2><label><input type="checkbox" id="past"> Show past alerts</label><div id="alerts"></div><h2>Departures more than 3 minutes late</h2><div id="days" aria-label="Choose days"></div><div id="list"></div></main>
 <script>
 const $=i=>document.getElementById(i), off=new Set();
 const fmt=(t,o)=>new Intl.DateTimeFormat("en-AU",{timeZone:"Australia/Sydney",...o}).format(t*1000);
@@ -24,18 +24,24 @@ let data;
 function draw(){
   $("up").textContent="Last checked "+fmt(data.updated,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
   $("alerts").replaceChildren();$("days").replaceChildren();$("list").replaceChildren();
-  const dates=[...new Set(data.trips.map(t=>t.date))].sort().reverse();
-  const alerts=data.alerts.filter(a=>!a.ended);
-  if(!alerts.length)el("p","No current Metro alerts from TfNSW.",$("alerts"));
-  for(const a of alerts){const c=el("article","",$("alerts"),"a");el("strong",a.title,c);el("div",a.detail,c)}
+  const dash=d=>`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`;
+  const dates=[...new Set(data.trips.map(t=>t.date).filter(d=>within(dash(d),dash(d))))].sort().reverse();
+  const iso=t=>new Intl.DateTimeFormat("en-CA",{timeZone:"Australia/Sydney"}).format(t*1000);
+  const from=$("from").value,to=$("to").value,within=(a,b)=>(!from||b>=from)&&(!to||a<=to);
+  const past=$("past").checked;
+  const alerts=data.alerts.filter(a=>past?within(iso(a.first),iso(a.ended||data.updated)):!a.ended).sort((a,b)=>b.first-a.first);
+  if(!alerts.length)el("p",past?"No alerts saved for these dates.":"No current Metro alerts from TfNSW.",$("alerts"));
+  for(const a of alerts){const c=el("article","",$("alerts"),"a");el("strong",a.title,c);el("div",a.detail,c);const when=t=>fmt(t,{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});el("small",a.ended?`Ran from ${when(a.first)} to ${when(a.ended)}`:`First seen ${when(a.first)}`,c)}
   for(const d of dates){const b=el("button",day(d),$("days"));b.setAttribute("aria-pressed",!off.has(d));b.onclick=()=>{off.has(d)?off.delete(d):off.add(d);draw()}}
-  const trips=data.trips.filter(t=>!off.has(t.date)).sort((a,b)=>b.stops[0].at-a.stops[0].at);
-  if(!trips.length)el("p",dates.length?"Select a day to see late trains.":"No late departures recorded yet.",$("list"));
+  const trips=data.trips.filter(t=>dates.includes(t.date)&&!off.has(t.date)).sort((a,b)=>b.stops[0].at-a.stops[0].at);
+  if(!trips.length)el("p",dates.length?"Select a day to see late trains.":"No late departures recorded for these dates.",$("list"));
   for(const t of trips){const f=t.stops[0],c=el("article","",$("list"));
     el("strong",`${day(t.date)}, ${hm(f.at)}: late from ${f.name} (${f.section})`,c);
     el("div",t.to?"Towards "+t.to:"",c);const o=el("ol","",c);
     for(const s of t.stops)el("li",`${s.name}, ${hm(s.at)}, ${Math.floor(s.delay/60)} min ${s.delay%60} s late (${s.section})`,o)}
 }
+for(const i of ["from","to","past"])$(i).onchange=()=>data&&draw();
+$("clear").onclick=()=>{$("from").value=$("to").value="";off.clear();data&&draw()};
 const load=()=>fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{data=d;draw()}).catch(()=>$("up").textContent="Couldn’t load data. Try refreshing.");
 load();setInterval(load,300000);
 </script></html>
