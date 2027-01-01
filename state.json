@@ -1,0 +1,17 @@
+{
+ "alerts": {
+  "891fb625-ec8e-547d-b6f2-2d5dd7576ae1": {
+   "detail": "The Chalmers Street entry and exit near the Dental Hospital is closed until further notice. Please use another entrance or exit",
+   "ended": null,
+   "first": 1798767652,
+   "title": "Station Update - Central"
+  },
+  "cc91e6a2-79fa-5c44-8077-bea86c4ede50": {
+   "detail": "From Sunday to Thursday, between 10pm and 5am, ceiling installation works will take place in the pedestrian tunnel between platforms 4 and 11 and the lower concourse.\n - During this time, the Redfern end stairs on Platforms 4 to 11 will be closed.\n - Customers will need to use the City end of the platform to exit via the Grand Concourse.\n - If you need assistance, ask station staff or call 9379 1777.",
+   "ended": null,
+   "first": 1798767652,
+   "title": "Station Update - Central"
+  }
+ },
+ "trips": {}
+}
