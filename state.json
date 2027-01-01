@@ -177,6 +177,36 @@
     }
    },
    "to": "Tallawong"
+  },
+  "20270102|0314-001-102-002:1000": {
+   "date": "20270102",
+   "stops": {
+    "219282": {
+     "at": 1798828270,
+     "delay": 259,
+     "name": "Belmore",
+     "section": "Southwest"
+    },
+    "2195132": {
+     "at": 1798828400,
+     "delay": 259,
+     "name": "Lakemba",
+     "section": "Southwest"
+    },
+    "2195142": {
+     "at": 1798828504,
+     "delay": 259,
+     "name": "Wiley Park",
+     "section": "Southwest"
+    },
+    "2196292": {
+     "at": 1798828617,
+     "delay": 259,
+     "name": "Punchbowl",
+     "section": "Southwest"
+    }
+   },
+   "to": "Bankstown"
   }
  }
 }
