@@ -187,21 +187,63 @@
      "name": "Belmore",
      "section": "Southwest"
     },
+    "2194112": {
+     "at": 1798828053,
+     "delay": 186,
+     "name": "Campsie",
+     "section": "Southwest"
+    },
     "2195132": {
-     "at": 1798828400,
-     "delay": 259,
+     "at": 1798828404,
+     "delay": 263,
      "name": "Lakemba",
      "section": "Southwest"
     },
     "2195142": {
-     "at": 1798828504,
-     "delay": 259,
+     "at": 1798828508,
+     "delay": 263,
      "name": "Wiley Park",
      "section": "Southwest"
     },
     "2196292": {
-     "at": 1798828617,
-     "delay": 259,
+     "at": 1798828624,
+     "delay": 266,
+     "name": "Punchbowl",
+     "section": "Southwest"
+    }
+   },
+   "to": "Bankstown"
+  },
+  "20270102|0314-001-103-002:1000": {
+   "date": "20270102",
+   "stops": {
+    "219282": {
+     "at": 1798828823,
+     "delay": 212,
+     "name": "Belmore",
+     "section": "Southwest"
+    },
+    "2194112": {
+     "at": 1798828652,
+     "delay": 185,
+     "name": "Campsie",
+     "section": "Southwest"
+    },
+    "2195132": {
+     "at": 1798828953,
+     "delay": 212,
+     "name": "Lakemba",
+     "section": "Southwest"
+    },
+    "2195142": {
+     "at": 1798829057,
+     "delay": 212,
+     "name": "Wiley Park",
+     "section": "Southwest"
+    },
+    "2196292": {
+     "at": 1798829170,
+     "delay": 212,
      "name": "Punchbowl",
      "section": "Southwest"
     }
