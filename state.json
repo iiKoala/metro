@@ -2681,6 +2681,36 @@
    },
    "to": "Tallawong"
   },
+  "20270102|0314-001-106-015:1000": {
+   "date": "20270102",
+   "stops": {
+    "2153403": {
+     "at": 1798896416,
+     "delay": 185,
+     "name": "Bella Vista",
+     "section": "Northwest"
+    },
+    "2153405": {
+     "at": 1798896262,
+     "delay": 185,
+     "name": "Norwest",
+     "section": "Northwest"
+    },
+    "2155266": {
+     "at": 1798896565,
+     "delay": 185,
+     "name": "Kellyville",
+     "section": "Northwest"
+    },
+    "2155268": {
+     "at": 1798896734,
+     "delay": 185,
+     "name": "Rouse Hill",
+     "section": "Northwest"
+    }
+   },
+   "to": "Tallawong"
+  },
   "20270102|0314-001-107-008:1000": {
    "date": "20270102",
    "stops": {
