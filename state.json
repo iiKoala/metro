@@ -957,122 +957,122 @@
    "date": "20270102",
    "stops": {
     "2000461": {
-     "at": 1798862962,
-     "delay": 557,
+     "at": 1798862991,
+     "delay": 586,
      "name": "Barangaroo",
      "section": "City"
     },
     "2000462": {
-     "at": 1798862830,
-     "delay": 557,
+     "at": 1798862859,
+     "delay": 586,
      "name": "Martin Place",
      "section": "City"
     },
     "2000465": {
-     "at": 1798862706,
-     "delay": 557,
+     "at": 1798862735,
+     "delay": 586,
      "name": "Gadigal",
      "section": "City"
     },
     "2000466": {
-     "at": 1798862576,
-     "delay": 557,
+     "at": 1798862605,
+     "delay": 586,
      "name": "Central",
      "section": "City"
     },
     "2017077": {
-     "at": 1798862436,
-     "delay": 557,
+     "at": 1798862465,
+     "delay": 586,
      "name": "Waterloo",
      "section": "City"
     },
     "204471": {
-     "at": 1798862213,
-     "delay": 557,
+     "at": 1798862243,
+     "delay": 587,
      "name": "Sydenham",
      "section": "City"
     },
     "2060114": {
-     "at": 1798863151,
-     "delay": 557,
+     "at": 1798863180,
+     "delay": 586,
      "name": "Victoria Cross",
      "section": "City"
     },
     "2065164": {
-     "at": 1798863279,
-     "delay": 557,
+     "at": 1798863308,
+     "delay": 586,
      "name": "Crows Nest",
      "section": "City"
     },
     "2067143": {
-     "at": 1798863507,
-     "delay": 557,
+     "at": 1798863536,
+     "delay": 586,
      "name": "Chatswood",
      "section": "Northwest"
     },
     "2113342": {
-     "at": 1798863947,
-     "delay": 557,
+     "at": 1798863976,
+     "delay": 586,
      "name": "Macquarie Park",
      "section": "Northwest"
     },
     "2113352": {
-     "at": 1798864062,
-     "delay": 557,
+     "at": 1798864091,
+     "delay": 586,
      "name": "Macquarie University",
      "section": "Northwest"
     },
     "2113362": {
-     "at": 1798863823,
-     "delay": 557,
+     "at": 1798863852,
+     "delay": 586,
      "name": "North Ryde",
      "section": "Northwest"
     },
     "2121226": {
-     "at": 1798864296,
-     "delay": 557,
+     "at": 1798864325,
+     "delay": 586,
      "name": "Epping",
      "section": "Northwest"
     },
     "2126160": {
-     "at": 1798864620,
-     "delay": 557,
+     "at": 1798864649,
+     "delay": 586,
      "name": "Cherrybrook",
      "section": "Northwest"
     },
     "2153403": {
-     "at": 1798865228,
-     "delay": 557,
+     "at": 1798865257,
+     "delay": 586,
      "name": "Bella Vista",
      "section": "Northwest"
     },
     "2153405": {
-     "at": 1798865074,
-     "delay": 557,
+     "at": 1798865103,
+     "delay": 586,
      "name": "Norwest",
      "section": "Northwest"
     },
     "2154263": {
-     "at": 1798864778,
-     "delay": 557,
+     "at": 1798864807,
+     "delay": 586,
      "name": "Castle Hill",
      "section": "Northwest"
     },
     "2154265": {
-     "at": 1798864925,
-     "delay": 557,
+     "at": 1798864954,
+     "delay": 586,
      "name": "Hills Showground",
      "section": "Northwest"
     },
     "2155266": {
-     "at": 1798865377,
-     "delay": 557,
+     "at": 1798865406,
+     "delay": 586,
      "name": "Kellyville",
      "section": "Northwest"
     },
     "2155268": {
-     "at": 1798865546,
-     "delay": 557,
+     "at": 1798865575,
+     "delay": 586,
      "name": "Rouse Hill",
      "section": "Northwest"
     },
@@ -1173,122 +1173,122 @@
    "date": "20270102",
    "stops": {
     "2000461": {
-     "at": 1798863626,
-     "delay": 381,
+     "at": 1798863700,
+     "delay": 455,
      "name": "Barangaroo",
      "section": "City"
     },
     "2000462": {
-     "at": 1798863494,
-     "delay": 381,
+     "at": 1798863568,
+     "delay": 455,
      "name": "Martin Place",
      "section": "City"
     },
     "2000465": {
-     "at": 1798863370,
-     "delay": 381,
+     "at": 1798863444,
+     "delay": 455,
      "name": "Gadigal",
      "section": "City"
     },
     "2000466": {
-     "at": 1798863240,
-     "delay": 381,
+     "at": 1798863314,
+     "delay": 455,
      "name": "Central",
      "section": "City"
     },
     "2017077": {
-     "at": 1798863100,
-     "delay": 381,
+     "at": 1798863174,
+     "delay": 455,
      "name": "Waterloo",
      "section": "City"
     },
     "204471": {
-     "at": 1798862877,
-     "delay": 381,
+     "at": 1798862951,
+     "delay": 455,
      "name": "Sydenham",
      "section": "City"
     },
     "2060114": {
-     "at": 1798863815,
-     "delay": 381,
+     "at": 1798863889,
+     "delay": 455,
      "name": "Victoria Cross",
      "section": "City"
     },
     "2065164": {
-     "at": 1798863943,
-     "delay": 381,
+     "at": 1798864017,
+     "delay": 455,
      "name": "Crows Nest",
      "section": "City"
     },
     "2067143": {
-     "at": 1798864171,
-     "delay": 381,
+     "at": 1798864245,
+     "delay": 455,
      "name": "Chatswood",
      "section": "Northwest"
     },
     "2113342": {
-     "at": 1798864611,
-     "delay": 381,
+     "at": 1798864685,
+     "delay": 455,
      "name": "Macquarie Park",
      "section": "Northwest"
     },
     "2113352": {
-     "at": 1798864726,
-     "delay": 381,
+     "at": 1798864800,
+     "delay": 455,
      "name": "Macquarie University",
      "section": "Northwest"
     },
     "2113362": {
-     "at": 1798864487,
-     "delay": 381,
+     "at": 1798864561,
+     "delay": 455,
      "name": "North Ryde",
      "section": "Northwest"
     },
     "2121226": {
-     "at": 1798864960,
-     "delay": 381,
+     "at": 1798865034,
+     "delay": 455,
      "name": "Epping",
      "section": "Northwest"
     },
     "2126160": {
-     "at": 1798865284,
-     "delay": 381,
+     "at": 1798865358,
+     "delay": 455,
      "name": "Cherrybrook",
      "section": "Northwest"
     },
     "2153403": {
-     "at": 1798865892,
-     "delay": 381,
+     "at": 1798865966,
+     "delay": 455,
      "name": "Bella Vista",
      "section": "Northwest"
     },
     "2153405": {
-     "at": 1798865738,
-     "delay": 381,
+     "at": 1798865812,
+     "delay": 455,
      "name": "Norwest",
      "section": "Northwest"
     },
     "2154263": {
-     "at": 1798865442,
-     "delay": 381,
+     "at": 1798865516,
+     "delay": 455,
      "name": "Castle Hill",
      "section": "Northwest"
     },
     "2154265": {
-     "at": 1798865589,
-     "delay": 381,
+     "at": 1798865663,
+     "delay": 455,
      "name": "Hills Showground",
      "section": "Northwest"
     },
     "2155266": {
-     "at": 1798866041,
-     "delay": 381,
+     "at": 1798866115,
+     "delay": 455,
      "name": "Kellyville",
      "section": "Northwest"
     },
     "2155268": {
-     "at": 1798866210,
-     "delay": 381,
+     "at": 1798866284,
+     "delay": 455,
      "name": "Rouse Hill",
      "section": "Northwest"
     },
@@ -1299,20 +1299,20 @@
      "section": "Southwest"
     },
     "2193111": {
-     "at": 1798862336,
-     "delay": 381,
+     "at": 1798862410,
+     "delay": 455,
      "name": "Canterbury",
      "section": "Southwest"
     },
     "2193121": {
-     "at": 1798862467,
-     "delay": 381,
+     "at": 1798862541,
+     "delay": 455,
      "name": "Hurlstone Park",
      "section": "Southwest"
     },
     "2194111": {
-     "at": 1798862195,
-     "delay": 381,
+     "at": 1798862220,
+     "delay": 406,
      "name": "Campsie",
      "section": "Southwest"
     },
@@ -1341,14 +1341,14 @@
      "section": "Southwest"
     },
     "220361": {
-     "at": 1798862587,
-     "delay": 381,
+     "at": 1798862661,
+     "delay": 455,
      "name": "Dulwich Hill",
      "section": "Southwest"
     },
     "2204121": {
-     "at": 1798862727,
-     "delay": 381,
+     "at": 1798862801,
+     "delay": 455,
      "name": "Marrickville",
      "section": "Southwest"
     }
@@ -1395,152 +1395,152 @@
    "date": "20270102",
    "stops": {
     "2000461": {
-     "at": 1798863964,
-     "delay": 299,
+     "at": 1798864018,
+     "delay": 353,
      "name": "Barangaroo",
      "section": "City"
     },
     "2000462": {
-     "at": 1798863832,
-     "delay": 299,
+     "at": 1798863886,
+     "delay": 353,
      "name": "Martin Place",
      "section": "City"
     },
     "2000465": {
-     "at": 1798863708,
-     "delay": 299,
+     "at": 1798863762,
+     "delay": 353,
      "name": "Gadigal",
      "section": "City"
     },
     "2000466": {
-     "at": 1798863578,
-     "delay": 299,
+     "at": 1798863632,
+     "delay": 353,
      "name": "Central",
      "section": "City"
     },
     "2017077": {
-     "at": 1798863438,
-     "delay": 299,
+     "at": 1798863492,
+     "delay": 353,
      "name": "Waterloo",
      "section": "City"
     },
     "204471": {
-     "at": 1798863215,
-     "delay": 299,
+     "at": 1798863269,
+     "delay": 353,
      "name": "Sydenham",
      "section": "City"
     },
     "2060114": {
-     "at": 1798864153,
-     "delay": 299,
+     "at": 1798864207,
+     "delay": 353,
      "name": "Victoria Cross",
      "section": "City"
     },
     "2065164": {
-     "at": 1798864281,
-     "delay": 299,
+     "at": 1798864335,
+     "delay": 353,
      "name": "Crows Nest",
      "section": "City"
     },
     "2067143": {
-     "at": 1798864509,
-     "delay": 299,
+     "at": 1798864563,
+     "delay": 353,
      "name": "Chatswood",
      "section": "Northwest"
     },
     "2113342": {
-     "at": 1798864949,
-     "delay": 299,
+     "at": 1798865003,
+     "delay": 353,
      "name": "Macquarie Park",
      "section": "Northwest"
     },
     "2113352": {
-     "at": 1798865064,
-     "delay": 299,
+     "at": 1798865118,
+     "delay": 353,
      "name": "Macquarie University",
      "section": "Northwest"
     },
     "2113362": {
-     "at": 1798864825,
-     "delay": 299,
+     "at": 1798864879,
+     "delay": 353,
      "name": "North Ryde",
      "section": "Northwest"
     },
     "2121226": {
-     "at": 1798865298,
-     "delay": 299,
+     "at": 1798865352,
+     "delay": 353,
      "name": "Epping",
      "section": "Northwest"
     },
     "2126160": {
-     "at": 1798865622,
-     "delay": 299,
+     "at": 1798865676,
+     "delay": 353,
      "name": "Cherrybrook",
      "section": "Northwest"
     },
     "2153403": {
-     "at": 1798866230,
-     "delay": 299,
+     "at": 1798866284,
+     "delay": 353,
      "name": "Bella Vista",
      "section": "Northwest"
     },
     "2153405": {
-     "at": 1798866076,
-     "delay": 299,
+     "at": 1798866130,
+     "delay": 353,
      "name": "Norwest",
      "section": "Northwest"
     },
     "2154263": {
-     "at": 1798865780,
-     "delay": 299,
+     "at": 1798865834,
+     "delay": 353,
      "name": "Castle Hill",
      "section": "Northwest"
     },
     "2154265": {
-     "at": 1798865927,
-     "delay": 299,
+     "at": 1798865981,
+     "delay": 353,
      "name": "Hills Showground",
      "section": "Northwest"
     },
     "2155266": {
-     "at": 1798866379,
-     "delay": 299,
+     "at": 1798866433,
+     "delay": 353,
      "name": "Kellyville",
      "section": "Northwest"
     },
     "2155268": {
-     "at": 1798866548,
-     "delay": 299,
+     "at": 1798866602,
+     "delay": 353,
      "name": "Rouse Hill",
      "section": "Northwest"
     },
     "219281": {
-     "at": 1798862383,
-     "delay": 299,
+     "at": 1798862437,
+     "delay": 353,
      "name": "Belmore",
      "section": "Southwest"
     },
     "2193111": {
-     "at": 1798862674,
-     "delay": 299,
+     "at": 1798862728,
+     "delay": 353,
      "name": "Canterbury",
      "section": "Southwest"
     },
     "2193121": {
-     "at": 1798862805,
-     "delay": 299,
+     "at": 1798862859,
+     "delay": 353,
      "name": "Hurlstone Park",
      "section": "Southwest"
     },
     "2194111": {
-     "at": 1798862533,
-     "delay": 299,
+     "at": 1798862587,
+     "delay": 353,
      "name": "Campsie",
      "section": "Southwest"
     },
     "2195131": {
-     "at": 1798862248,
-     "delay": 299,
+     "at": 1798862276,
+     "delay": 327,
      "name": "Lakemba",
      "section": "Southwest"
     },
@@ -1557,14 +1557,14 @@
      "section": "Southwest"
     },
     "220361": {
-     "at": 1798862925,
-     "delay": 299,
+     "at": 1798862979,
+     "delay": 353,
      "name": "Dulwich Hill",
      "section": "Southwest"
     },
     "2204121": {
-     "at": 1798863065,
-     "delay": 299,
+     "at": 1798863119,
+     "delay": 353,
      "name": "Marrickville",
      "section": "Southwest"
     }
@@ -1593,14 +1593,14 @@
      "section": "Southwest"
     },
     "2195142": {
-     "at": 1798862175,
-     "delay": 330,
+     "at": 1798862245,
+     "delay": 400,
      "name": "Wiley Park",
      "section": "Southwest"
     },
     "2196292": {
-     "at": 1798862288,
-     "delay": 330,
+     "at": 1798862392,
+     "delay": 434,
      "name": "Punchbowl",
      "section": "Southwest"
     }
@@ -1611,8 +1611,8 @@
    "date": "20270102",
    "stops": {
     "219282": {
-     "at": 1798862234,
-     "delay": 203,
+     "at": 1798862305,
+     "delay": 274,
      "name": "Belmore",
      "section": "Southwest"
     },
@@ -1623,20 +1623,56 @@
      "section": "Southwest"
     },
     "2195132": {
-     "at": 1798862364,
-     "delay": 203,
+     "at": 1798862467,
+     "delay": 306,
      "name": "Lakemba",
      "section": "Southwest"
     },
     "2195142": {
-     "at": 1798862468,
-     "delay": 203,
+     "at": 1798862571,
+     "delay": 306,
      "name": "Wiley Park",
      "section": "Southwest"
     },
     "2196292": {
-     "at": 1798862581,
-     "delay": 203,
+     "at": 1798862684,
+     "delay": 306,
+     "name": "Punchbowl",
+     "section": "Southwest"
+    }
+   },
+   "to": "Bankstown"
+  },
+  "20270102|0314-001-109-008:1000": {
+   "date": "20270102",
+   "stops": {
+    "219282": {
+     "at": 1798862632,
+     "delay": 181,
+     "name": "Belmore",
+     "section": "Southwest"
+    },
+    "2194112": {
+     "at": 1798862488,
+     "delay": 181,
+     "name": "Campsie",
+     "section": "Southwest"
+    },
+    "2195132": {
+     "at": 1798862762,
+     "delay": 181,
+     "name": "Lakemba",
+     "section": "Southwest"
+    },
+    "2195142": {
+     "at": 1798862866,
+     "delay": 181,
+     "name": "Wiley Park",
+     "section": "Southwest"
+    },
+    "2196292": {
+     "at": 1798862979,
+     "delay": 181,
      "name": "Punchbowl",
      "section": "Southwest"
     }
@@ -2079,20 +2115,20 @@
      "section": "Northwest"
     },
     "2126160": {
-     "at": 1798861953,
-     "delay": 410,
+     "at": 1798861932,
+     "delay": 389,
      "name": "Cherrybrook",
      "section": "Northwest"
     },
     "2153403": {
-     "at": 1798862574,
-     "delay": 423,
+     "at": 1798862569,
+     "delay": 418,
      "name": "Bella Vista",
      "section": "Northwest"
     },
     "2153405": {
-     "at": 1798862420,
-     "delay": 423,
+     "at": 1798862415,
+     "delay": 418,
      "name": "Norwest",
      "section": "Northwest"
     },
@@ -2103,20 +2139,20 @@
      "section": "Northwest"
     },
     "2154265": {
-     "at": 1798862271,
-     "delay": 423,
+     "at": 1798862266,
+     "delay": 418,
      "name": "Hills Showground",
      "section": "Northwest"
     },
     "2155266": {
-     "at": 1798862723,
-     "delay": 423,
+     "at": 1798862718,
+     "delay": 418,
      "name": "Kellyville",
      "section": "Northwest"
     },
     "2155268": {
-     "at": 1798862892,
-     "delay": 423,
+     "at": 1798862887,
+     "delay": 418,
      "name": "Rouse Hill",
      "section": "Northwest"
     },
@@ -2421,122 +2457,122 @@
    "date": "20270102",
    "stops": {
     "2000461": {
-     "at": 1798863325,
-     "delay": 500,
+     "at": 1798863372,
+     "delay": 547,
      "name": "Barangaroo",
      "section": "City"
     },
     "2000462": {
-     "at": 1798863193,
-     "delay": 500,
+     "at": 1798863240,
+     "delay": 547,
      "name": "Martin Place",
      "section": "City"
     },
     "2000465": {
-     "at": 1798863069,
-     "delay": 500,
+     "at": 1798863116,
+     "delay": 547,
      "name": "Gadigal",
      "section": "City"
     },
     "2000466": {
-     "at": 1798862939,
-     "delay": 500,
+     "at": 1798862986,
+     "delay": 547,
      "name": "Central",
      "section": "City"
     },
     "2017077": {
-     "at": 1798862799,
-     "delay": 500,
+     "at": 1798862846,
+     "delay": 547,
      "name": "Waterloo",
      "section": "City"
     },
     "204471": {
-     "at": 1798862576,
-     "delay": 500,
+     "at": 1798862623,
+     "delay": 547,
      "name": "Sydenham",
      "section": "City"
     },
     "2060114": {
-     "at": 1798863514,
-     "delay": 500,
+     "at": 1798863561,
+     "delay": 547,
      "name": "Victoria Cross",
      "section": "City"
     },
     "2065164": {
-     "at": 1798863642,
-     "delay": 500,
+     "at": 1798863689,
+     "delay": 547,
      "name": "Crows Nest",
      "section": "City"
     },
     "2067143": {
-     "at": 1798863870,
-     "delay": 500,
+     "at": 1798863917,
+     "delay": 547,
      "name": "Chatswood",
      "section": "Northwest"
     },
     "2113342": {
-     "at": 1798864310,
-     "delay": 500,
+     "at": 1798864357,
+     "delay": 547,
      "name": "Macquarie Park",
      "section": "Northwest"
     },
     "2113352": {
-     "at": 1798864425,
-     "delay": 500,
+     "at": 1798864472,
+     "delay": 547,
      "name": "Macquarie University",
      "section": "Northwest"
     },
     "2113362": {
-     "at": 1798864186,
-     "delay": 500,
+     "at": 1798864233,
+     "delay": 547,
      "name": "North Ryde",
      "section": "Northwest"
     },
     "2121226": {
-     "at": 1798864659,
-     "delay": 500,
+     "at": 1798864706,
+     "delay": 547,
      "name": "Epping",
      "section": "Northwest"
     },
     "2126160": {
-     "at": 1798864983,
-     "delay": 500,
+     "at": 1798865030,
+     "delay": 547,
      "name": "Cherrybrook",
      "section": "Northwest"
     },
     "2153403": {
-     "at": 1798865591,
-     "delay": 500,
+     "at": 1798865638,
+     "delay": 547,
      "name": "Bella Vista",
      "section": "Northwest"
     },
     "2153405": {
-     "at": 1798865437,
-     "delay": 500,
+     "at": 1798865484,
+     "delay": 547,
      "name": "Norwest",
      "section": "Northwest"
     },
     "2154263": {
-     "at": 1798865141,
-     "delay": 500,
+     "at": 1798865188,
+     "delay": 547,
      "name": "Castle Hill",
      "section": "Northwest"
     },
     "2154265": {
-     "at": 1798865288,
-     "delay": 500,
+     "at": 1798865335,
+     "delay": 547,
      "name": "Hills Showground",
      "section": "Northwest"
     },
     "2155266": {
-     "at": 1798865740,
-     "delay": 500,
+     "at": 1798865787,
+     "delay": 547,
      "name": "Kellyville",
      "section": "Northwest"
     },
     "2155268": {
-     "at": 1798865909,
-     "delay": 500,
+     "at": 1798865956,
+     "delay": 547,
      "name": "Rouse Hill",
      "section": "Northwest"
     },
@@ -2583,14 +2619,14 @@
      "section": "Southwest"
     },
     "220361": {
-     "at": 1798862286,
-     "delay": 500,
+     "at": 1798862310,
+     "delay": 524,
      "name": "Dulwich Hill",
      "section": "Southwest"
     },
     "2204121": {
-     "at": 1798862426,
-     "delay": 500,
+     "at": 1798862473,
+     "delay": 547,
      "name": "Marrickville",
      "section": "Southwest"
     }
@@ -2601,37 +2637,223 @@
    "date": "20270102",
    "stops": {
     "219282": {
-     "at": 1798861475,
-     "delay": 284,
+     "at": 1798861478,
+     "delay": 287,
      "name": "Belmore",
      "section": "Southwest"
     },
     "2194112": {
-     "at": 1798861261,
-     "delay": 214,
+     "at": 1798861267,
+     "delay": 220,
      "name": "Campsie",
      "section": "Southwest"
     },
     "2195132": {
-     "at": 1798861655,
-     "delay": 334,
+     "at": 1798861647,
+     "delay": 326,
      "name": "Lakemba",
      "section": "Southwest"
     },
     "2195142": {
-     "at": 1798861782,
-     "delay": 357,
+     "at": 1798861784,
+     "delay": 359,
      "name": "Wiley Park",
      "section": "Southwest"
     },
     "2196292": {
-     "at": 1798861939,
-     "delay": 401,
+     "at": 1798861944,
+     "delay": 406,
      "name": "Punchbowl",
      "section": "Southwest"
     }
    },
    "to": "Bankstown"
+  },
+  "20270102|0314-001-116-005:1000": {
+   "date": "20270102",
+   "stops": {
+    "2000461": {
+     "at": 1798864376,
+     "delay": 291,
+     "name": "Barangaroo",
+     "section": "City"
+    },
+    "2000462": {
+     "at": 1798864244,
+     "delay": 291,
+     "name": "Martin Place",
+     "section": "City"
+    },
+    "2000465": {
+     "at": 1798864120,
+     "delay": 291,
+     "name": "Gadigal",
+     "section": "City"
+    },
+    "2000466": {
+     "at": 1798863990,
+     "delay": 291,
+     "name": "Central",
+     "section": "City"
+    },
+    "2017077": {
+     "at": 1798863850,
+     "delay": 291,
+     "name": "Waterloo",
+     "section": "City"
+    },
+    "204471": {
+     "at": 1798863627,
+     "delay": 291,
+     "name": "Sydenham",
+     "section": "City"
+    },
+    "2060114": {
+     "at": 1798864565,
+     "delay": 291,
+     "name": "Victoria Cross",
+     "section": "City"
+    },
+    "2065164": {
+     "at": 1798864693,
+     "delay": 291,
+     "name": "Crows Nest",
+     "section": "City"
+    },
+    "2067143": {
+     "at": 1798864921,
+     "delay": 291,
+     "name": "Chatswood",
+     "section": "Northwest"
+    },
+    "2113342": {
+     "at": 1798865361,
+     "delay": 291,
+     "name": "Macquarie Park",
+     "section": "Northwest"
+    },
+    "2113352": {
+     "at": 1798865476,
+     "delay": 291,
+     "name": "Macquarie University",
+     "section": "Northwest"
+    },
+    "2113362": {
+     "at": 1798865237,
+     "delay": 291,
+     "name": "North Ryde",
+     "section": "Northwest"
+    },
+    "2121226": {
+     "at": 1798865710,
+     "delay": 291,
+     "name": "Epping",
+     "section": "Northwest"
+    },
+    "2126160": {
+     "at": 1798866034,
+     "delay": 291,
+     "name": "Cherrybrook",
+     "section": "Northwest"
+    },
+    "2153403": {
+     "at": 1798866642,
+     "delay": 291,
+     "name": "Bella Vista",
+     "section": "Northwest"
+    },
+    "2153405": {
+     "at": 1798866488,
+     "delay": 291,
+     "name": "Norwest",
+     "section": "Northwest"
+    },
+    "2154263": {
+     "at": 1798866192,
+     "delay": 291,
+     "name": "Castle Hill",
+     "section": "Northwest"
+    },
+    "2154265": {
+     "at": 1798866339,
+     "delay": 291,
+     "name": "Hills Showground",
+     "section": "Northwest"
+    },
+    "2155266": {
+     "at": 1798866791,
+     "delay": 291,
+     "name": "Kellyville",
+     "section": "Northwest"
+    },
+    "2155268": {
+     "at": 1798866960,
+     "delay": 291,
+     "name": "Rouse Hill",
+     "section": "Northwest"
+    },
+    "219281": {
+     "at": 1798862795,
+     "delay": 291,
+     "name": "Belmore",
+     "section": "Southwest"
+    },
+    "2193111": {
+     "at": 1798863086,
+     "delay": 291,
+     "name": "Canterbury",
+     "section": "Southwest"
+    },
+    "2193121": {
+     "at": 1798863217,
+     "delay": 291,
+     "name": "Hurlstone Park",
+     "section": "Southwest"
+    },
+    "2194111": {
+     "at": 1798862945,
+     "delay": 291,
+     "name": "Campsie",
+     "section": "Southwest"
+    },
+    "2195131": {
+     "at": 1798862660,
+     "delay": 291,
+     "name": "Lakemba",
+     "section": "Southwest"
+    },
+    "2195141": {
+     "at": 1798862554,
+     "delay": 291,
+     "name": "Wiley Park",
+     "section": "Southwest"
+    },
+    "2196291": {
+     "at": 1798862442,
+     "delay": 291,
+     "name": "Punchbowl",
+     "section": "Southwest"
+    },
+    "2200514": {
+     "at": 1798862193,
+     "delay": 213,
+     "name": "Bankstown",
+     "section": "Southwest"
+    },
+    "220361": {
+     "at": 1798863337,
+     "delay": 291,
+     "name": "Dulwich Hill",
+     "section": "Southwest"
+    },
+    "2204121": {
+     "at": 1798863477,
+     "delay": 291,
+     "name": "Marrickville",
+     "section": "Southwest"
+    }
+   },
+   "to": "Tallawong"
   },
   "20270102|0314-001-153-009:1000": {
    "date": "20270102",
@@ -2955,152 +3177,158 @@
    "date": "20270102",
    "stops": {
     "2000461": {
-     "at": 1798859441,
-     "delay": 396,
+     "at": 1798859452,
+     "delay": 407,
      "name": "Barangaroo",
      "section": "City"
     },
     "2000462": {
-     "at": 1798859331,
-     "delay": 418,
+     "at": 1798859320,
+     "delay": 407,
      "name": "Martin Place",
      "section": "City"
     },
     "2000465": {
-     "at": 1798859207,
-     "delay": 418,
+     "at": 1798859210,
+     "delay": 421,
      "name": "Gadigal",
      "section": "City"
     },
     "2000466": {
-     "at": 1798859098,
-     "delay": 439,
+     "at": 1798859087,
+     "delay": 428,
      "name": "Central",
      "section": "City"
     },
     "2017077": {
-     "at": 1798858949,
-     "delay": 430,
+     "at": 1798858941,
+     "delay": 422,
      "name": "Waterloo",
      "section": "City"
     },
     "204471": {
-     "at": 1798858724,
-     "delay": 428,
+     "at": 1798858717,
+     "delay": 421,
      "name": "Sydenham",
      "section": "City"
     },
     "2060114": {
-     "at": 1798859630,
-     "delay": 396,
+     "at": 1798859629,
+     "delay": 395,
      "name": "Victoria Cross",
      "section": "City"
     },
     "2065164": {
-     "at": 1798859758,
-     "delay": 396,
+     "at": 1798859761,
+     "delay": 399,
      "name": "Crows Nest",
      "section": "City"
     },
     "2067143": {
-     "at": 1798859986,
-     "delay": 396,
+     "at": 1798859982,
+     "delay": 392,
      "name": "Chatswood",
      "section": "Northwest"
     },
     "2113342": {
-     "at": 1798860425,
-     "delay": 395,
+     "at": 1798860424,
+     "delay": 394,
      "name": "Macquarie Park",
      "section": "Northwest"
     },
     "2113352": {
-     "at": 1798860540,
-     "delay": 395,
+     "at": 1798860546,
+     "delay": 401,
      "name": "Macquarie University",
      "section": "Northwest"
     },
     "2113362": {
-     "at": 1798860301,
-     "delay": 395,
+     "at": 1798860298,
+     "delay": 392,
      "name": "North Ryde",
      "section": "Northwest"
     },
     "2121226": {
-     "at": 1798860774,
-     "delay": 395,
+     "at": 1798860763,
+     "delay": 384,
      "name": "Epping",
      "section": "Northwest"
     },
     "2126160": {
-     "at": 1798861098,
-     "delay": 395,
+     "at": 1798861095,
+     "delay": 392,
      "name": "Cherrybrook",
      "section": "Northwest"
     },
     "2153403": {
-     "at": 1798861736,
-     "delay": 425,
+     "at": 1798861722,
+     "delay": 411,
      "name": "Bella Vista",
      "section": "Northwest"
     },
     "2153405": {
-     "at": 1798861576,
-     "delay": 419,
+     "at": 1798861565,
+     "delay": 408,
      "name": "Norwest",
      "section": "Northwest"
     },
     "2154263": {
-     "at": 1798861256,
-     "delay": 395,
+     "at": 1798861257,
+     "delay": 396,
      "name": "Castle Hill",
      "section": "Northwest"
     },
     "2154265": {
-     "at": 1798861403,
-     "delay": 395,
+     "at": 1798861409,
+     "delay": 401,
      "name": "Hills Showground",
      "section": "Northwest"
     },
     "2155266": {
-     "at": 1798861884,
-     "delay": 424,
+     "at": 1798861875,
+     "delay": 415,
      "name": "Kellyville",
      "section": "Northwest"
     },
     "2155268": {
-     "at": 1798862055,
-     "delay": 426,
+     "at": 1798862043,
+     "delay": 414,
      "name": "Rouse Hill",
      "section": "Northwest"
     },
+    "219281": {
+     "at": 1798857646,
+     "delay": 182,
+     "name": "Belmore",
+     "section": "Southwest"
+    },
     "2193111": {
-     "at": 1798858047,
-     "delay": 292,
+     "at": 1798858046,
+     "delay": 291,
      "name": "Canterbury",
      "section": "Southwest"
     },
     "2193121": {
-     "at": 1798858226,
-     "delay": 340,
+     "at": 1798858221,
+     "delay": 335,
      "name": "Hurlstone Park",
      "section": "Southwest"
     },
     "2194111": {
-     "at": 1798857858,
-     "delay": 244,
+     "at": 1798857848,
+     "delay": 234,
      "name": "Campsie",
      "section": "Southwest"
     },
     "220361": {
-     "at": 1798858367,
-     "delay": 361,
+     "at": 1798858361,
+     "delay": 355,
      "name": "Dulwich Hill",
      "section": "Southwest"
     },
     "2204121": {
-     "at": 1798858531,
-     "delay": 385,
+     "at": 1798858539,
+     "delay": 393,
      "name": "Marrickville",
      "section": "Southwest"
     }
