@@ -3,7 +3,7 @@
   "1eb0e8b5-b3c5-5c91-b777-a3cf77f5464f": {
    "detail": "Due to a technical issue, some replacement bus timetables may not show up on Trip Planner and Transport Apps. Buses are running frequently.",
    "effect": 8,
-   "ended": null,
+   "ended": 1798877744,
    "first": 1798857333,
    "title": "Station Update - Allawah, Arncliffe, Banksia and more"
   },
