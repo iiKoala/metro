@@ -4394,11 +4394,119 @@
   "20270102|0314-001-114-012:1000": {
    "date": "20270102",
    "stops": {
+    "2000460": {
+     "at": 1798897454,
+     "delay": 185,
+     "name": "Barangaroo",
+     "section": "City"
+    },
+    "2000463": {
+     "at": 1798897603,
+     "delay": 185,
+     "name": "Martin Place",
+     "section": "City"
+    },
+    "2000464": {
+     "at": 1798897711,
+     "delay": 185,
+     "name": "Gadigal",
+     "section": "City"
+    },
+    "2000467": {
+     "at": 1798897839,
+     "delay": 185,
+     "name": "Central",
+     "section": "City"
+    },
+    "2017078": {
+     "at": 1798897969,
+     "delay": 185,
+     "name": "Waterloo",
+     "section": "City"
+    },
+    "204472": {
+     "at": 1798898205,
+     "delay": 185,
+     "name": "Sydenham",
+     "section": "City"
+    },
+    "2060115": {
+     "at": 1798897268,
+     "delay": 185,
+     "name": "Victoria Cross",
+     "section": "City"
+    },
+    "2065163": {
+     "at": 1798897128,
+     "delay": 185,
+     "name": "Crows Nest",
+     "section": "City"
+    },
+    "2067142": {
+     "at": 1798896911,
+     "delay": 185,
+     "name": "Chatswood",
+     "section": "Northwest"
+    },
     "2126159": {
      "at": 1798895764,
      "delay": 186,
      "name": "Cherrybrook",
      "section": "Northwest"
+    },
+    "219282": {
+     "at": 1798898996,
+     "delay": 185,
+     "name": "Belmore",
+     "section": "Southwest"
+    },
+    "2193112": {
+     "at": 1798898708,
+     "delay": 185,
+     "name": "Canterbury",
+     "section": "Southwest"
+    },
+    "2193122": {
+     "at": 1798898577,
+     "delay": 185,
+     "name": "Hurlstone Park",
+     "section": "Southwest"
+    },
+    "2194112": {
+     "at": 1798898852,
+     "delay": 185,
+     "name": "Campsie",
+     "section": "Southwest"
+    },
+    "2195132": {
+     "at": 1798899126,
+     "delay": 185,
+     "name": "Lakemba",
+     "section": "Southwest"
+    },
+    "2195142": {
+     "at": 1798899230,
+     "delay": 185,
+     "name": "Wiley Park",
+     "section": "Southwest"
+    },
+    "2196292": {
+     "at": 1798899343,
+     "delay": 185,
+     "name": "Punchbowl",
+     "section": "Southwest"
+    },
+    "220362": {
+     "at": 1798898463,
+     "delay": 185,
+     "name": "Dulwich Hill",
+     "section": "Southwest"
+    },
+    "2204122": {
+     "at": 1798898338,
+     "delay": 185,
+     "name": "Marrickville",
+     "section": "Southwest"
     }
    },
    "to": "Bankstown"
