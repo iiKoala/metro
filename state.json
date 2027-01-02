@@ -4395,8 +4395,8 @@
    "date": "20270102",
    "stops": {
     "2126159": {
-     "at": 1798895764,
-     "delay": 186,
+     "at": 1798895759,
+     "delay": 181,
      "name": "Cherrybrook",
      "section": "Northwest"
     }
