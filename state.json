@@ -5090,12 +5090,6 @@
   "20270102|0314-001-151-015:1000": {
    "date": "20270102",
    "stops": {
-    "2000461": {
-     "at": 1798887554,
-     "delay": 194,
-     "name": "Barangaroo",
-     "section": "City"
-    },
     "2000462": {
      "at": 1798887422,
      "delay": 194,
@@ -5125,90 +5119,6 @@
      "delay": 194,
      "name": "Sydenham",
      "section": "City"
-    },
-    "2060114": {
-     "at": 1798887743,
-     "delay": 194,
-     "name": "Victoria Cross",
-     "section": "City"
-    },
-    "2065164": {
-     "at": 1798887871,
-     "delay": 194,
-     "name": "Crows Nest",
-     "section": "City"
-    },
-    "2067143": {
-     "at": 1798888099,
-     "delay": 194,
-     "name": "Chatswood",
-     "section": "Northwest"
-    },
-    "2113342": {
-     "at": 1798888539,
-     "delay": 194,
-     "name": "Macquarie Park",
-     "section": "Northwest"
-    },
-    "2113352": {
-     "at": 1798888654,
-     "delay": 194,
-     "name": "Macquarie University",
-     "section": "Northwest"
-    },
-    "2113362": {
-     "at": 1798888415,
-     "delay": 194,
-     "name": "North Ryde",
-     "section": "Northwest"
-    },
-    "2121226": {
-     "at": 1798888888,
-     "delay": 194,
-     "name": "Epping",
-     "section": "Northwest"
-    },
-    "2126160": {
-     "at": 1798889212,
-     "delay": 194,
-     "name": "Cherrybrook",
-     "section": "Northwest"
-    },
-    "2153403": {
-     "at": 1798889820,
-     "delay": 194,
-     "name": "Bella Vista",
-     "section": "Northwest"
-    },
-    "2153405": {
-     "at": 1798889666,
-     "delay": 194,
-     "name": "Norwest",
-     "section": "Northwest"
-    },
-    "2154263": {
-     "at": 1798889370,
-     "delay": 194,
-     "name": "Castle Hill",
-     "section": "Northwest"
-    },
-    "2154265": {
-     "at": 1798889517,
-     "delay": 194,
-     "name": "Hills Showground",
-     "section": "Northwest"
-    },
-    "2155266": {
-     "at": 1798889969,
-     "delay": 194,
-     "name": "Kellyville",
-     "section": "Northwest"
-    },
-    "2155268": {
-     "at": 1798890138,
-     "delay": 194,
-     "name": "Rouse Hill",
-     "section": "Northwest"
     },
     "220361": {
      "at": 1798886515,
